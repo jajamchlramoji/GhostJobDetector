@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Ghost Job Detector — Indeed",
+  "version": "0.1.0",
+  "description": "Flags Indeed listings that show signs of being ghost jobs (stale, reposted, or boilerplate-heavy).",
+  "permissions": ["storage"],
+  "host_permissions": ["*://*.indeed.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.indeed.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
